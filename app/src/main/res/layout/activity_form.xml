@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".ActivityForm"
+
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/titre1"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_name"
+        android:textStyle="normal"
+        android:layout_marginLeft="12sp"
+        android:textSize="18sp"
+        />
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#E9DFF2"
+        android:layout_margin="16dp"
+        >
+        <EditText
+            android:id="@+id/Nom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:padding="10dp"
+            android:inputType="text"
+            android:hint="Entrer votre Nom..."
+            android:maxLength="20"
+
+            />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_prenom"
+        android:layout_marginLeft="12sp"
+        android:textStyle="normal"
+        android:textSize="18sp"
+        />
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#E9DFF2"
+        android:layout_margin="16dp"
+        >
+        <EditText
+            android:id="@+id/Prenom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:padding="10dp"
+            android:inputType="text"
+            android:hint="Entrer votre prenom..."
+            />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_age"
+        android:layout_marginLeft="12sp"
+        android:textStyle="normal"
+        android:textSize="18sp"
+        />
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#E9DFF2"
+        android:layout_margin="16dp"
+        >
+        <EditText
+            android:id="@+id/age"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:padding="10dp"
+            android:inputType="number"
+            android:hint="Entrer votre age..."
+            />
+    </androidx.cardview.widget.CardView>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_genre"
+        android:layout_marginLeft="12sp"
+        android:textStyle="normal"
+        android:textSize="18sp"
+        />
+
+    <RadioGroup
+        android:id="@+id/Genre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <RadioButton
+            android:id="@+id/female"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="femme"
+            android:layout_margin="16sp"
+            />
+        <RadioButton
+            android:id="@+id/male"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="homme"
+            android:layout_margin="16sp"
+            />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/check"
+        android:layout_marginLeft="12sp"
+        android:textStyle="normal"
+        android:textSize="18sp"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+
+
+    <CheckBox
+        android:id="@+id/webId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DEVWFS"
+        android:layout_marginLeft="8sp"
+        />
+    <CheckBox
+        android:id="@+id/appId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DEVOAM"
+        android:layout_marginLeft="8sp"
+        />
+
+        <CheckBox
+            android:id="@+id/cyberId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="IDOCS"
+            android:layout_marginLeft="8sp"
+            />
+
+    </LinearLayout>
+
+    <Spinner
+        android:id="@+id/spinnerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12sp"
+        />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="isActif"
+
+        />
+
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12sp"
+        />
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_Add"
+        android:layout_gravity="end"
+        android:enabled="false"
+        />
+
+
+</LinearLayout>
+
+</ScrollView>

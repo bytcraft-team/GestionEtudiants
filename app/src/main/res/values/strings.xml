@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">EFM_Interface</string>
+    <string name="titre1">Formulaire d_inscription</string>
+    <string name="label_name">Nom</string>
+    <string name="label_prenom">Prenom</string>
+    <string name="label_age">Age</string>
+    <string name="label_genre">Genre</string>
+    <string name="check">filiere</string>
+    <string name="btn_Add">Ajouter</string>
+</resources>
